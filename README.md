@@ -11,6 +11,53 @@
   <img src="banner.gif" width="100%"/>
 </p>
 
+<!-- ===== THE WORK ===== -->
+
+<h1 align="center">Sport science that helps coaches decide</h1>
+
+<p align="center">
+Who needs a fast run. Who is tired. What a drill costs. Whether training worked.<br>
+I build rugby league tools that answer those questions on one page.
+</p>
+
+<p align="center">
+  <a href="https://toginky.github.io/sports-science-portfolio/"><img src="https://raw.githubusercontent.com/Toginky/sports-science-portfolio/main/preview.png" alt="Portfolio home page with 28 projects" width="85%"/></a>
+  <br><b><a href="https://toginky.github.io/sports-science-portfolio/">Try all 28 projects in your browser</a></b>
+</p>
+
+<table>
+  <tr>
+    <td width="42%"><a href="https://github.com/Toginky/gps-session-report"><img src="https://raw.githubusercontent.com/Toginky/gps-session-report/main/report.png" alt="GPS session report" width="100%"/></a></td>
+    <td><h3><a href="https://github.com/Toginky/gps-session-report">GPS session report</a></h3>One page that tells a coach who worked, who didn't, and who still needs a fast run.</td>
+  </tr>
+  <tr>
+    <td width="42%"><a href="https://github.com/Toginky/speed-profile-from-training"><img src="https://raw.githubusercontent.com/Toginky/speed-profile-from-training/main/profile.png" alt="Speed profile from training" width="100%"/></a></td>
+    <td><h3><a href="https://github.com/Toginky/speed-profile-from-training">Speed profile from training</a></h3>Does a player need acceleration or top speed? Answered without giving up a session to test it.</td>
+  </tr>
+  <tr>
+    <td width="42%"><a href="https://github.com/Toginky/heart-rate-gap-fill"><img src="https://raw.githubusercontent.com/Toginky/heart-rate-gap-fill/main/fill.png" alt="Heart rate gap fill" width="100%"/></a></td>
+    <td><h3><a href="https://github.com/Toginky/heart-rate-gap-fill">Heart rate gap fill</a></h3>Keeps the hardest contact sessions usable when a strap slips.</td>
+  </tr>
+  <tr>
+    <td width="42%"><a href="https://github.com/Toginky/kick-chase-analysis"><img src="https://raw.githubusercontent.com/Toginky/kick-chase-analysis/main/chases.png" alt="Kick chase analysis" width="100%"/></a></td>
+    <td><h3><a href="https://github.com/Toginky/kick-chase-analysis">Kick chase analysis</a></h3>Who gets to speed on a kick chase, and who still does on the last one.</td>
+  </tr>
+  <tr>
+    <td width="42%"><a href="https://github.com/Toginky/jump-force-trace"><img src="https://raw.githubusercontent.com/Toginky/jump-force-trace/main/jumps.png" alt="Jump force trace" width="100%"/></a></td>
+    <td><h3><a href="https://github.com/Toginky/jump-force-trace">Jump force trace</a></h3>Two players, same jump height, different training. The force curve shows why.</td>
+  </tr>
+</table>
+
+**What I work with:** GPS and heart rate monitoring, speed and force profiling, load planning, readiness testing, coach reporting. Python, R, SQL and JavaScript.
+
+<sub>Independent projects on made-up data. Directed by me, built with AI coding tools.</sub>
+
+<br>
+
+---
+
+<p align="center"><i>The serious part ends here.</i></p>
+
 <!-- ===== VIBE CODED INTRO ===== -->
 
 ```python
