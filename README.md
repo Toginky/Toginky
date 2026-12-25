@@ -1,6 +1,6 @@
 <!-- ===== THE WORK ===== -->
 <p align="center">
-  <img src="assets/hero.svg" alt="Kit, sport scientist who builds. I turn training data into answers a coach can use before the next session." width="100%"/>
+  <img src="https://toginky.github.io/sports-science-portfolio/profile/hero.svg" alt="Kit, sport scientist who builds. I turn training data into answers a coach can use before the next session." width="100%"/>
 </p>
 
 <p align="center">
@@ -23,12 +23,12 @@ I'm into how players get faster, how much work they can handle, and how to tell 
 ### Things I've built
 
 <p align="center">
-  <a href="https://toginky.github.io/sports-science-portfolio/"><img src="assets/portfolio.svg" alt="Live portfolio, every project with a demo you can try" width="390"/></a>
-  <a href="https://github.com/Toginky/gps-session-report"><img src="assets/gps.svg" alt="GPS session report: who worked, who didn't, who still needs a fast run" width="390"/></a>
-  <a href="https://github.com/Toginky/speed-profile-from-training"><img src="assets/speed.svg" alt="Speed profile: acceleration or top speed, read from normal training" width="390"/></a>
-  <a href="https://github.com/Toginky/heart-rate-gap-fill"><img src="assets/heart.svg" alt="Heart rate gap fill: keeps contact sessions usable when a strap slips" width="390"/></a>
-  <a href="https://github.com/Toginky/kick-chase-analysis"><img src="assets/chase.svg" alt="Kick chase: who gets to speed, and who still does on the last one" width="390"/></a>
-  <a href="https://github.com/Toginky/jump-force-trace"><img src="assets/jump.svg" alt="Jump force trace: same height, different training" width="390"/></a>
+  <a href="https://toginky.github.io/sports-science-portfolio/"><img src="https://toginky.github.io/sports-science-portfolio/profile/portfolio.svg" alt="Live portfolio, every project with a demo you can try" width="390"/></a>
+  <a href="https://github.com/Toginky/gps-session-report"><img src="https://toginky.github.io/sports-science-portfolio/profile/gps.svg" alt="GPS session report: who worked, who didn't, who still needs a fast run" width="390"/></a>
+  <a href="https://github.com/Toginky/speed-profile-from-training"><img src="https://toginky.github.io/sports-science-portfolio/profile/speed.svg" alt="Speed profile: acceleration or top speed, read from normal training" width="390"/></a>
+  <a href="https://github.com/Toginky/heart-rate-gap-fill"><img src="https://toginky.github.io/sports-science-portfolio/profile/heart.svg" alt="Heart rate gap fill: keeps contact sessions usable when a strap slips" width="390"/></a>
+  <a href="https://github.com/Toginky/kick-chase-analysis"><img src="https://toginky.github.io/sports-science-portfolio/profile/chase.svg" alt="Kick chase: who gets to speed, and who still does on the last one" width="390"/></a>
+  <a href="https://github.com/Toginky/jump-force-trace"><img src="https://toginky.github.io/sports-science-portfolio/profile/jump.svg" alt="Jump force trace: same height, different training" width="390"/></a>
 </p>
 
 **Work with:** GPS, heart rate, speed and force profiles, jump testing, wellness<br>
