@@ -16,14 +16,14 @@
 
 Hey, I'm Kit, a sport scientist in Sydney working in rugby league.
 
-I build things that make training data useful: session reports, speed profiles, heart rate models, jump testing and planning tools. **28 projects so far, and you can [try every one in your browser](https://toginky.github.io/sports-science-portfolio/).**
+I build things that make training data useful: session reports, speed profiles, heart rate models, jump testing and planning tools. **You can [try every one in your browser](https://toginky.github.io/sports-science-portfolio/).**
 
 I'm into how players get faster, how much work they can handle, and how to tell when they're cooked.
 
 ### Things I've built
 
 <p align="center">
-  <a href="https://toginky.github.io/sports-science-portfolio/"><img src="assets/portfolio.svg" alt="Live portfolio, 28 projects with demos you can try" width="390"/></a>
+  <a href="https://toginky.github.io/sports-science-portfolio/"><img src="assets/portfolio.svg" alt="Live portfolio, every project with a demo you can try" width="390"/></a>
   <a href="https://github.com/Toginky/gps-session-report"><img src="assets/gps.svg" alt="GPS session report: who worked, who didn't, who still needs a fast run" width="390"/></a>
   <a href="https://github.com/Toginky/speed-profile-from-training"><img src="assets/speed.svg" alt="Speed profile: acceleration or top speed, read from normal training" width="390"/></a>
   <a href="https://github.com/Toginky/heart-rate-gap-fill"><img src="assets/heart.svg" alt="Heart rate gap fill: keeps contact sessions usable when a strap slips" width="390"/></a>
