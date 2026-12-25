@@ -14,9 +14,13 @@
   </samp>
 </p>
 
-I'm a sport scientist in Sydney working in rugby league. Coaches get more data than they have time to read, so I build tools that cut it down to a decision: **who needs a fast run, who is tired, what a drill costs, and whether the training worked.**
+Hey, I'm Kit, a sport scientist in Sydney working in rugby league.
 
-### Start here
+I build things that make training data useful: session reports, speed profiles, heart rate models, jump testing and planning tools. **28 projects so far, and you can [try every one in your browser](https://toginky.github.io/sports-science-portfolio/).**
+
+I'm into how players get faster, how much work they can handle, and how to tell when they're cooked.
+
+### Things I've built
 
 <p align="center">
   <a href="https://toginky.github.io/sports-science-portfolio/"><img src="assets/portfolio.svg" alt="Live portfolio, 28 projects with demos you can try" width="390"/></a>
@@ -27,13 +31,8 @@ I'm a sport scientist in Sydney working in rugby league. Coaches get more data t
   <a href="https://github.com/Toginky/jump-force-trace"><img src="assets/jump.svg" alt="Jump force trace: same height, different training" width="390"/></a>
 </p>
 
-<table>
-  <tr>
-    <td valign="top" width="33%"><h3>Measure</h3>GPS and heart rate<br>Speed and force profiles<br>Jump and strength testing<br>Wellness and readiness</td>
-    <td valign="top" width="33%"><h3>Build</h3>Python, R, SQL<br>React and TypeScript<br>Automated reports<br>Tested code</td>
-    <td valign="top" width="33%"><h3>Decide</h3>One page per question<br>Players against their own best<br>Plain words, no jargon<br>Gaps in the data shown</td>
-  </tr>
-</table>
+**Work with:** GPS, heart rate, speed and force profiles, jump testing, wellness<br>
+**Build with:** Python, R, SQL, JavaScript, React
 
 <sub>Independent projects. All players and numbers are made up.</sub>
 
