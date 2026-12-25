@@ -1,3 +1,46 @@
+<!-- ===== THE WORK ===== -->
+<p align="center">
+  <img src="assets/hero.svg" alt="Kit, sport scientist who builds. I turn training data into answers a coach can use before the next session." width="100%"/>
+</p>
+
+<p align="center">
+  <samp>
+    <a href="https://toginky.github.io/sports-science-portfolio/">portfolio</a> .
+    <a href="https://github.com/Toginky/gps-session-report">gps</a> .
+    <a href="https://github.com/Toginky/speed-profile-from-training">speed</a> .
+    <a href="https://github.com/Toginky/heart-rate-gap-fill">heart rate</a> .
+    <a href="https://github.com/Toginky/kick-chase-analysis">kick chase</a> .
+    <a href="https://github.com/Toginky/jump-force-trace">jumps</a>
+  </samp>
+</p>
+
+I'm a sport scientist in Sydney working in rugby league. Coaches get more data than they have time to read, so I build tools that cut it down to a decision: **who needs a fast run, who is tired, what a drill costs, and whether the training worked.**
+
+### Start here
+
+<p align="center">
+  <a href="https://toginky.github.io/sports-science-portfolio/"><img src="assets/portfolio.svg" alt="Live portfolio, 28 projects with demos you can try" width="390"/></a>
+  <a href="https://github.com/Toginky/gps-session-report"><img src="assets/gps.svg" alt="GPS session report: who worked, who didn't, who still needs a fast run" width="390"/></a>
+  <a href="https://github.com/Toginky/speed-profile-from-training"><img src="assets/speed.svg" alt="Speed profile: acceleration or top speed, read from normal training" width="390"/></a>
+  <a href="https://github.com/Toginky/heart-rate-gap-fill"><img src="assets/heart.svg" alt="Heart rate gap fill: keeps contact sessions usable when a strap slips" width="390"/></a>
+  <a href="https://github.com/Toginky/kick-chase-analysis"><img src="assets/chase.svg" alt="Kick chase: who gets to speed, and who still does on the last one" width="390"/></a>
+  <a href="https://github.com/Toginky/jump-force-trace"><img src="assets/jump.svg" alt="Jump force trace: same height, different training" width="390"/></a>
+</p>
+
+<table>
+  <tr>
+    <td valign="top" width="33%"><h3>Measure</h3>GPS and heart rate<br>Speed and force profiles<br>Jump and strength testing<br>Wellness and readiness</td>
+    <td valign="top" width="33%"><h3>Build</h3>Python, R, SQL<br>React and TypeScript<br>Automated reports<br>Tested code</td>
+    <td valign="top" width="33%"><h3>Decide</h3>One page per question<br>Players against their own best<br>Plain words, no jargon<br>Gaps in the data shown</td>
+  </tr>
+</table>
+
+<sub>Independent projects. All players and numbers are made up.</sub>
+
+<br><br>
+
+<!-- ===== THE REST OF ME ===== -->
+
 <!--
   PALETTE
   midnight  0B1026
@@ -10,53 +53,6 @@
 <p align="center">
   <img src="banner.gif" width="100%"/>
 </p>
-
-<!-- ===== THE WORK ===== -->
-
-<h1 align="center">Sport science that helps coaches decide</h1>
-
-<p align="center">
-Who needs a fast run. Who is tired. What a drill costs. Whether training worked.<br>
-I build rugby league tools that answer those questions on one page.
-</p>
-
-<p align="center">
-  <a href="https://toginky.github.io/sports-science-portfolio/"><img src="https://raw.githubusercontent.com/Toginky/sports-science-portfolio/main/preview.png" alt="Portfolio home page with 28 projects" width="85%"/></a>
-  <br><b><a href="https://toginky.github.io/sports-science-portfolio/">Try all 28 projects in your browser</a></b>
-</p>
-
-<table>
-  <tr>
-    <td width="42%"><a href="https://github.com/Toginky/gps-session-report"><img src="https://raw.githubusercontent.com/Toginky/gps-session-report/main/report.png" alt="GPS session report" width="100%"/></a></td>
-    <td><h3><a href="https://github.com/Toginky/gps-session-report">GPS session report</a></h3>One page that tells a coach who worked, who didn't, and who still needs a fast run.</td>
-  </tr>
-  <tr>
-    <td width="42%"><a href="https://github.com/Toginky/speed-profile-from-training"><img src="https://raw.githubusercontent.com/Toginky/speed-profile-from-training/main/profile.png" alt="Speed profile from training" width="100%"/></a></td>
-    <td><h3><a href="https://github.com/Toginky/speed-profile-from-training">Speed profile from training</a></h3>Does a player need acceleration or top speed? Answered without giving up a session to test it.</td>
-  </tr>
-  <tr>
-    <td width="42%"><a href="https://github.com/Toginky/heart-rate-gap-fill"><img src="https://raw.githubusercontent.com/Toginky/heart-rate-gap-fill/main/fill.png" alt="Heart rate gap fill" width="100%"/></a></td>
-    <td><h3><a href="https://github.com/Toginky/heart-rate-gap-fill">Heart rate gap fill</a></h3>Keeps the hardest contact sessions usable when a strap slips.</td>
-  </tr>
-  <tr>
-    <td width="42%"><a href="https://github.com/Toginky/kick-chase-analysis"><img src="https://raw.githubusercontent.com/Toginky/kick-chase-analysis/main/chases.png" alt="Kick chase analysis" width="100%"/></a></td>
-    <td><h3><a href="https://github.com/Toginky/kick-chase-analysis">Kick chase analysis</a></h3>Who gets to speed on a kick chase, and who still does on the last one.</td>
-  </tr>
-  <tr>
-    <td width="42%"><a href="https://github.com/Toginky/jump-force-trace"><img src="https://raw.githubusercontent.com/Toginky/jump-force-trace/main/jumps.png" alt="Jump force trace" width="100%"/></a></td>
-    <td><h3><a href="https://github.com/Toginky/jump-force-trace">Jump force trace</a></h3>Two players, same jump height, different training. The force curve shows why.</td>
-  </tr>
-</table>
-
-**What I work with:** GPS and heart rate monitoring, speed and force profiling, load planning, readiness testing, coach reporting. Python, R, SQL and JavaScript.
-
-<sub>Independent projects on made-up data. Directed by me, built with AI coding tools.</sub>
-
-<br>
-
----
-
-<p align="center"><i>The serious part ends here.</i></p>
 
 <!-- ===== VIBE CODED INTRO ===== -->
 
@@ -160,3 +156,5 @@ hobbies: ["Gaming", "Anime", "Running (out of money)"]
     <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5BC0EB,50:BFE6F7,100:FFFFFF&height=110&section=footer" width="100%"/>
   </picture>
 </p>
+
+<p align="center"><sub>Projects directed by me, built with AI coding tools.</sub></p>
